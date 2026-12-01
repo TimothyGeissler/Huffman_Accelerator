@@ -1,0 +1,19 @@
+# Frozen fixture provenance (Gate 0 snapshot).
+#
+# These are the SHA-256 digests of the four fixtures as recorded in the
+# frozen trial baseline commit f0ed6fa6a1fe0e747e8fc72ac633c8e10ae9632d
+# ("Frozen AES trial baseline") of the Gate 0 snapshot. The release
+# campaign (run_campaign.py preflight) compares the live bytes under
+# aes/vectors/ against these digests before any simulation uses them;
+# a mismatch aborts the run.
+#
+# Additionally, the FIPS forward S-box decoded as 256 raw bytes in
+# ascending input order has the pinned digest:
+#   c2d8e5eed6cbebd8625fc18f81486a7733c04f9b0129ffbe974c68b90308b4f2  v2_sbox.hex(raw256)
+#
+#   <sha256>  <file>
+1184005c5e77aad20f212cc86971b71b44ebe63294aa87948e05fcf7b287ddd1  v1_kat.csv
+255b654e22c71cdfdc2f978cd317c7569e7a259a9140cb106435dc13ea5f88be  v2_mixcol.csv
+29190d148e7103651a9747e640c48457bd47e64493f21fc67742f936f78e9fdd  v2_sbox.hex
+c2d8e5eed6cbebd8625fc18f81486a7733c04f9b0129ffbe974c68b90308b4f2  v2_sbox.hex(raw256)
+08c55fbd1741482181fdca431b0e4b2ab903310b84b799b4b1986de1cc724965  v3_rounds.csv
