@@ -1,0 +1,22 @@
+{
+ "name": "d6_lanes",
+ "lanes": 1,
+ "kind": "rtl",
+ "stats": {
+  "accepted": 1,
+  "retired": 1,
+  "aborted": 0,
+  "accepted_blocks": 1,
+  "retired_blocks": 1,
+  "aborted_blocks": 0,
+  "key_loads": 1,
+  "stall_edges": 0
+ },
+ "errors": [],
+ "edges": 229,
+ "srcid": "ef47991b40a39ba15ffa04b46fa85156381b8f456d407319b705c28820bafe9d",
+ "exclusions": [
+  "L=1: one-hot variety and interior popcount are not legal",
+  "L<4: no interior-hole masks exist"
+ ]
+}

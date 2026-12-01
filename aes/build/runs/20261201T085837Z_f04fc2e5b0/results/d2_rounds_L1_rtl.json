@@ -1,0 +1,18 @@
+{
+ "name": "d2_rounds",
+ "lanes": 1,
+ "kind": "rtl",
+ "stats": {
+  "accepted": 1,
+  "retired": 1,
+  "aborted": 0,
+  "accepted_blocks": 1,
+  "retired_blocks": 1,
+  "aborted_blocks": 0,
+  "key_loads": 1,
+  "stall_edges": 0
+ },
+ "errors": [],
+ "edges": 231,
+ "srcid": "f04fc2e5b0507b3927f72d00905a933ec60fca97388063bae1b12fff58281724"
+}

@@ -1,0 +1,79 @@
+{
+ "name": "d5_flow",
+ "lanes": 2,
+ "kind": "rtl",
+ "stats": {
+  "accepted": 3,
+  "retired": 3,
+  "aborted": 0,
+  "accepted_blocks": 3,
+  "retired_blocks": 3,
+  "aborted_blocks": 0,
+  "key_loads": 1,
+  "stall_edges": 0
+ },
+ "errors": [],
+ "edges": 588,
+ "flow_report": {
+  "held_before_key": {
+   "accepted": 1,
+   "retired": 1,
+   "aborted": 0,
+   "accepted_blocks": 1,
+   "retired_blocks": 1,
+   "aborted_blocks": 0,
+   "key_loads": 1,
+   "stall_edges": 0
+  },
+  "stall1": {
+   "accepted": 3,
+   "retired": 3,
+   "aborted": 0,
+   "accepted_blocks": 3,
+   "retired_blocks": 3,
+   "aborted_blocks": 0,
+   "key_loads": 1,
+   "stall_edges": 0
+  },
+  "stall8": {
+   "accepted": 3,
+   "retired": 3,
+   "aborted": 0,
+   "accepted_blocks": 3,
+   "retired_blocks": 3,
+   "aborted_blocks": 0,
+   "key_loads": 1,
+   "stall_edges": 21
+  },
+  "stall32": {
+   "accepted": 3,
+   "retired": 3,
+   "aborted": 0,
+   "accepted_blocks": 3,
+   "retired_blocks": 3,
+   "aborted_blocks": 0,
+   "key_loads": 1,
+   "stall_edges": 93
+  },
+  "alternate_ready": {
+   "accepted": 3,
+   "retired": 3,
+   "aborted": 0,
+   "accepted_blocks": 3,
+   "retired_blocks": 3,
+   "aborted_blocks": 0,
+   "key_loads": 1,
+   "stall_edges": 0
+  },
+  "bubbles": {
+   "accepted": 3,
+   "retired": 3,
+   "aborted": 0,
+   "accepted_blocks": 3,
+   "retired_blocks": 3,
+   "aborted_blocks": 0,
+   "key_loads": 1,
+   "stall_edges": 0
+  }
+ }
+}

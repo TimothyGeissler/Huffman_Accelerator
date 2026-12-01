@@ -1,0 +1,18 @@
+{
+ "icarus": {
+  "aes_top_corrupt": {
+   "mutation_detected": "PASS"
+  },
+  "aes_top_swap": {
+   "mutation_detected": "PASS"
+  }
+ },
+ "verilator": {
+  "aes_top_corrupt": {
+   "mutation_detected": "PASS"
+  },
+  "aes_top_swap": {
+   "mutation_detected": "PASS"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "d5_source_violation",
+ "lanes": 32,
+ "kind": "rtl",
+ "stats": {
+  "accepted": 0,
+  "retired": 0,
+  "aborted": 0,
+  "accepted_blocks": 0,
+  "retired_blocks": 0,
+  "aborted_blocks": 0,
+  "key_loads": 1,
+  "stall_edges": 0
+ },
+ "errors": [
+  "edge 9: source violated stability: in payload changed while valid and blocked"
+ ],
+ "edges": 9,
+ "injected": "payload mutation while in_valid held and blocked"
+}

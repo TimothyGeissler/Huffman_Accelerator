@@ -1,0 +1,21 @@
+{
+ "top": "aes_top",
+ "scenario": "std",
+ "clean": true,
+ "lanes": 2,
+ "errors": 0,
+ "first_error": null,
+ "first_error_edge": null,
+ "retired": 4,
+ "aborted": 0,
+ "stats": {
+  "accepted": 4,
+  "retired": 4,
+  "aborted": 0,
+  "accepted_blocks": 8,
+  "retired_blocks": 8,
+  "aborted_blocks": 0,
+  "key_loads": 1,
+  "stall_edges": 0
+ }
+}

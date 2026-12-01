@@ -1,0 +1,21 @@
+{
+ "top": "aes_top_corrupt",
+ "scenario": "held_reset",
+ "clean": false,
+ "lanes": 2,
+ "errors": 3,
+ "first_error": "edge 228: visible lane 0 mismatch got=c32d9c183e5b132e3e43fd740aa1290e want=c32d9c183e5b132e3e43fd740aa1290f",
+ "first_error_edge": 228,
+ "retired": 2,
+ "aborted": 1,
+ "stats": {
+  "accepted": 3,
+  "retired": 2,
+  "aborted": 1,
+  "accepted_blocks": 6,
+  "retired_blocks": 4,
+  "aborted_blocks": 2,
+  "key_loads": 2,
+  "stall_edges": 5
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "action": "directed",
+ "srcid": "97675cd6a548b026ca36c4dde74ad19c4430007cb7279fb8dd042cbf404f277d",
+ "start_iso": "2026-12-01T08:19:47Z",
+ "cases": [
+  {
+   "key": "d1_units",
+   "tests": {},
+   "xml": null,
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T081947Z_97675cd6a5/results/d1_units.json",
+   "unit_only": true,
+   "workload": "d1_units",
+   "notes": "D1 primitives + D2 key bank; iverilog only, generated vectors"
+  },
+  {
+   "key": "directed|verilator|L1",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS",
+    "d2_rounds": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T081947Z_97675cd6a5/results/directed_verilator_L1.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation; +d2_rounds (L=1 RTL debug probes)"
+  },
+  {
+   "key": "scoreboard_regression",
+   "tests": {},
+   "xml": null,
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T081947Z_97675cd6a5/results/scoreboard_regression.json",
+   "unit_only": true,
+   "workload": "scoreboard",
+   "notes": "permanent Gate-0 scoreboard regression; snapshot processing path, no DUT"
+  }
+ ]
+}

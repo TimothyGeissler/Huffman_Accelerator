@@ -1,0 +1,18 @@
+{
+ "name": "d6_lanes",
+ "lanes": 4,
+ "kind": "rtl",
+ "stats": {
+  "accepted": 8,
+  "retired": 8,
+  "aborted": 0,
+  "accepted_blocks": 15,
+  "retired_blocks": 15,
+  "aborted_blocks": 0,
+  "key_loads": 1,
+  "stall_edges": 0
+ },
+ "errors": [],
+ "edges": 1440,
+ "exclusions": []
+}

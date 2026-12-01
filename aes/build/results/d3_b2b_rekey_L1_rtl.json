@@ -1,0 +1,17 @@
+{
+ "name": "d3_b2b_rekey",
+ "lanes": 1,
+ "kind": "rtl",
+ "stats": {
+  "accepted": 4,
+  "retired": 4,
+  "aborted": 0,
+  "accepted_blocks": 4,
+  "retired_blocks": 4,
+  "aborted_blocks": 0,
+  "key_loads": 3,
+  "stall_edges": 79
+ },
+ "errors": [],
+ "edges": 1138
+}

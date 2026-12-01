@@ -1,0 +1,54 @@
+[
+ {
+  "bench": "B1",
+  "lanes": 1,
+  "K": 6,
+  "first_ready": 57,
+  "expected": 57,
+  "ok": true
+ },
+ {
+  "bench": "B2",
+  "lanes": 1,
+  "retires": [
+   228,
+   400,
+   572,
+   744,
+   916,
+   1088
+  ],
+  "intervals": [
+   172,
+   172,
+   172,
+   172,
+   172
+  ],
+  "expected": [
+   172,
+   172,
+   172,
+   172,
+   172
+  ],
+  "ok": true
+ },
+ {
+  "bench": "B3",
+  "lanes": 1,
+  "r0": 228,
+  "r1": 410,
+  "gap": 182,
+  "expected": 182,
+  "ok": true
+ },
+ {
+  "bench": "B4",
+  "lanes": 1,
+  "K": 230,
+  "retire": 452,
+  "expected": 452,
+  "ok": true
+ }
+]

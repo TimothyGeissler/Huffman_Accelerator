@@ -1,0 +1,243 @@
+{
+ "action": "directed",
+ "srcid": "ff95bee9f232a8863a7566b44a1aedd5eb48e0793fc2f8685477ec9808bf5693",
+ "start_iso": "2026-12-01T09:05:34Z",
+ "cases": [
+  {
+   "key": "d1_units",
+   "tests": {},
+   "xml": null,
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/d1_units.json",
+   "unit_only": true,
+   "workload": "d1_units",
+   "notes": "D1 primitives + D2 key bank; iverilog only, generated vectors"
+  },
+  {
+   "key": "directed|icarus|L1",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS",
+    "d2_rounds": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_icarus_L1.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation; +d2_rounds (L=1 RTL debug probes)"
+  },
+  {
+   "key": "directed|icarus|L2",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_icarus_L2.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation"
+  },
+  {
+   "key": "directed|icarus|L4",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_icarus_L4.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation"
+  },
+  {
+   "key": "directed|icarus|L8",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_icarus_L8.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation"
+  },
+  {
+   "key": "directed|icarus|L16",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_icarus_L16.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation"
+  },
+  {
+   "key": "directed|icarus|L32",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_icarus_L32.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation"
+  },
+  {
+   "key": "directed|verilator|L1",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS",
+    "d2_rounds": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_verilator_L1.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation; +d2_rounds (L=1 RTL debug probes)"
+  },
+  {
+   "key": "directed|verilator|L2",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_verilator_L2.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation"
+  },
+  {
+   "key": "directed|verilator|L4",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_verilator_L4.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation"
+  },
+  {
+   "key": "directed|verilator|L8",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_verilator_L8.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation"
+  },
+  {
+   "key": "directed|verilator|L16",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_verilator_L16.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation"
+  },
+  {
+   "key": "directed|verilator|L32",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d5_priority": "PASS",
+    "d5_source_violation": "PASS",
+    "d6_lanes": "PASS",
+    "d7_timing_trace": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/directed_verilator_L32.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "all directed tests in one module invocation"
+  },
+  {
+   "key": "scoreboard_regression",
+   "tests": {},
+   "xml": null,
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T090534Z_ff95bee9f2/results/scoreboard_regression.json",
+   "unit_only": true,
+   "workload": "scoreboard",
+   "notes": "permanent Gate-0 scoreboard regression; snapshot processing path, no DUT"
+  }
+ ]
+}

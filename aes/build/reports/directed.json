@@ -1,0 +1,123 @@
+{
+ "d1": true,
+ "icarus_L1": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ },
+ "icarus_L2": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ },
+ "icarus_L4": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ },
+ "icarus_L8": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ },
+ "icarus_L16": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ },
+ "icarus_L32": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ },
+ "verilator_L1": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ },
+ "verilator_L2": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ },
+ "verilator_L4": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ },
+ "verilator_L8": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ },
+ "verilator_L16": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ },
+ "verilator_L32": {
+  "d2_kat": "PASS",
+  "d2_rounds": "PASS",
+  "d3_b2b_rekey": "PASS",
+  "d4_reset": "PASS",
+  "d5_flow": "PASS",
+  "d5_priority": "PASS",
+  "d5_source_violation": "PASS",
+  "d6_lanes": "PASS"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "d6_lanes",
+ "lanes": 2,
+ "kind": "rtl",
+ "stats": {
+  "accepted": 5,
+  "retired": 5,
+  "aborted": 0,
+  "accepted_blocks": 6,
+  "retired_blocks": 6,
+  "aborted_blocks": 0,
+  "key_loads": 1,
+  "stall_edges": 0
+ },
+ "errors": [],
+ "edges": 921,
+ "exclusions": [
+  "L<4: no interior-hole masks exist"
+ ]
+}

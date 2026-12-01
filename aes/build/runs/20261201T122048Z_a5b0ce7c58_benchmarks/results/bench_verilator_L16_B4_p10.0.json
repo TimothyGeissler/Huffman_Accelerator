@@ -1,0 +1,45 @@
+[
+ {
+  "bench": "B4",
+  "lanes": 16,
+  "period_ns": 10.0,
+  "ok": true,
+  "batches": 64,
+  "retired": 64,
+  "aborted": 0,
+  "retired_blocks": 1024,
+  "inclusive_cycles": null,
+  "blocks_per_cycle": null,
+  "bytes_per_cycle": null,
+  "utilization": 1.0,
+  "key_loads": 8,
+  "stall_edges": 0,
+  "n_batches": 64,
+  "epochs": 8,
+  "per_epoch": 8,
+  "boundaries": [
+   223,
+   223,
+   223,
+   223,
+   223,
+   223,
+   223
+  ],
+  "in_epoch_intervals": [
+   172
+  ],
+  "first_A": 57,
+  "last_O": 11421,
+  "first_ct_after_rekey": {
+   "epoch1": "59b70c4c7f6c6bb5015a86942996650e4b5d91e067b576a36d9424d4bb4d5bc6",
+   "epoch2": "396c210bc7abacc5d0aef3c1ba460891d4f2c693cd732b8f26d14dc83416cb49",
+   "epoch3": "0aa6011bd39c9bfaecda1a6254b6be87046a62d8e03e048653451d6ab07805da",
+   "epoch4": "fca2a234f75ec6857289be3c3a953303f397f11f2993761a375c17fae6ccee43",
+   "epoch5": "0792a6ae0376fe764d448b493b88f6fe976ce80975e9db5ca0de087d73d411c7",
+   "epoch6": "6397155a903d95dfc548e5f0a1cfc997528e2857a8f0c0e7759e534be16022c4",
+   "epoch7": "e6326c8a62b708b7d241163c70164365b00a69b6696f5ef74826cedc4c9bca0d"
+  },
+  "ct_digest": "e7e677eb1983e293a3ee5a5181e84d746152ee943d490c257e026a6c5f268f73"
+ }
+]

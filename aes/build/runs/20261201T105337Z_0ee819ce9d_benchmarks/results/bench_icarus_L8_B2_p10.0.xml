@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites name="cocotb tests"><testsuite name="bench_perf" errors="0" failures="1" skipped="0" tests="1" time="4.335" timestamp="2026-12-01T10:53:57.895775+00:00" hostname="spark-03ef"><testcase classname="bench_perf" name="bench_suite" time="4.335"><failure message="min() iterable argument is empty" type="ValueError">Traceback (most recent call last):
+  File "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/bench_perf.py", line 345, in bench_suite
+    results.append(await b2_throughput(dut, L))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/bench_perf.py", line 200, in b2_throughput
+    va=_stats([v - a for a, v in zip(book.As, book.Vs)]),
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/bench_perf.py", line 65, in _stats
+    return dict(min=min(xs), median=_median(xs), max=max(xs))
+                    ^^^^^^^
+ValueError: min() iterable argument is empty
+</failure><properties><property name="cocotb" value="True" /><property name="random_seed" value="1796122433" /><property name="file" value="/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/bench_perf.py" /><property name="line" value="337" /><property name="sim_time_unit" value="ns" /><property name="sim_time_start" value="0.0" /><property name="sim_time_stop" value="440835.912" /><property name="sim_time_duration" value="440835.912" /><property name="sim_time_ratio" value="101701.09490155034" /></properties><system-err>Test failed with COCOTB_RANDOM_SEED=1796122433
+</system-err></testcase></testsuite></testsuites>

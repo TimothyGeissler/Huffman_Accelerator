@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites name="cocotb tests"><testsuite name="mutation" errors="0" failures="1" skipped="0" tests="1" time="0.001" timestamp="2026-12-01T09:12:09.503854+00:00" hostname="spark-03ef"><testcase classname="mutation" name="mutation_detected" time="0.001"><failure message="Int value (3) out of range for assignment of 1-bit signal ('in_mask')" type="ValueError">Traceback (most recent call last):
+  File "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/mutation.py", line 120, in mutation_detected
+    bench = await run_traffic(dut, L, scenario, clean)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/mutation.py", line 63, in run_traffic
+    await bench.accept_batch(_blocks(L, i), mask)
+  File "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/env.py", line 501, in accept_batch
+    await self.pump(1)
+  File "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/env.py", line 182, in pump
+    self._apply(drive)
+  File "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/env.py", line 202, in _apply
+    d.in_mask.value = self.d_in_mask
+    ^^^^^^^^^^^^^^^
+  File "/home/timdg/tools/pyenv/lib/python3.12/site-packages/cocotb/handle.py", line 883, in value
+    return self._set_value(value, _GPISetAction.DEPOSIT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/timdg/tools/pyenv/lib/python3.12/site-packages/cocotb/handle.py", line 1269, in _set_value
+    raise ValueError(
+ValueError: Int value (3) out of range for assignment of 1-bit signal ('in_mask')
+</failure><properties><property name="cocotb" value="True" /><property name="random_seed" value="1796116329" /><property name="file" value="/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/mutation.py" /><property name="line" value="114" /><property name="sim_time_unit" value="ns" /><property name="sim_time_start" value="0.0" /><property name="sim_time_stop" value="69.993" /><property name="sim_time_duration" value="69.993" /><property name="sim_time_ratio" value="73652.96360105295" /></properties><system-err>Test failed with COCOTB_RANDOM_SEED=1796116329
+</system-err></testcase></testsuite></testsuites>

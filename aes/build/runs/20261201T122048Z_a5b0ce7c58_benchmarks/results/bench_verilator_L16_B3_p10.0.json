@@ -1,0 +1,80 @@
+[
+ {
+  "bench": "B3",
+  "lanes": 16,
+  "period_ns": 10.0,
+  "ok": true,
+  "batches": 64,
+  "retired": 64,
+  "aborted": 0,
+  "retired_blocks": 1024,
+  "inclusive_cycles": null,
+  "blocks_per_cycle": null,
+  "bytes_per_cycle": null,
+  "utilization": 1.0,
+  "key_loads": 1,
+  "stall_edges": 448,
+  "n_batches": 64,
+  "onehot": false,
+  "stall": 8,
+  "first_A": 57,
+  "last_O": 11576,
+  "a_to_a_intervals": [
+   180
+  ],
+  "ov": [
+   8
+  ],
+  "useful_blocks": 1024,
+  "va": {
+   "min": 171,
+   "median": 171.0,
+   "max": 171
+  },
+  "oa": {
+   "min": 179,
+   "median": 179.0,
+   "max": 179
+  },
+  "ct_digest": "e49726c8dbd440e95ad6121b0e88677297b35980a75bae68d02b717a4db491e6"
+ },
+ {
+  "bench": "B3",
+  "lanes": 16,
+  "period_ns": 10.0,
+  "ok": true,
+  "batches": 64,
+  "retired": 64,
+  "aborted": 0,
+  "retired_blocks": 64,
+  "inclusive_cycles": null,
+  "blocks_per_cycle": null,
+  "bytes_per_cycle": null,
+  "utilization": 0.0625,
+  "key_loads": 1,
+  "stall_edges": 448,
+  "n_batches": 64,
+  "onehot": true,
+  "stall": 8,
+  "first_A": 57,
+  "last_O": 11576,
+  "a_to_a_intervals": [
+   180
+  ],
+  "ov": [
+   8
+  ],
+  "useful_blocks": 64,
+  "va": {
+   "min": 171,
+   "median": 171.0,
+   "max": 171
+  },
+  "oa": {
+   "min": 179,
+   "median": 179.0,
+   "max": 179
+  },
+  "ct_digest": "10af3c4cd80cbb49a0d5fd1d17b938545f6e9471de27944720d0c84f2b15bf27"
+ }
+]

@@ -1,0 +1,180 @@
+{
+ "name": "d4_reset",
+ "lanes": 1,
+ "kind": "rtl",
+ "stats": {
+  "accepted": 2,
+  "retired": 1,
+  "aborted": 1,
+  "accepted_blocks": 2,
+  "retired_blocks": 1,
+  "aborted_blocks": 1,
+  "key_loads": 2,
+  "stall_edges": 82
+ },
+ "errors": [],
+ "edges": 538,
+ "srcid": "f04fc2e5b0507b3927f72d00905a933ec60fca97388063bae1b12fff58281724",
+ "reset_report": {
+  "idlex1": {
+   "accepted": 1,
+   "retired": 1,
+   "aborted": 0,
+   "accepted_blocks": 1,
+   "retired_blocks": 1,
+   "aborted_blocks": 0,
+   "key_loads": 2,
+   "stall_edges": 0
+  },
+  "expand_earlyx1": {
+   "accepted": 0,
+   "retired": 0,
+   "aborted": 0,
+   "accepted_blocks": 0,
+   "retired_blocks": 0,
+   "aborted_blocks": 0,
+   "key_loads": 2,
+   "stall_edges": 0
+  },
+  "expand_last_commitx1": {
+   "accepted": 0,
+   "retired": 0,
+   "aborted": 0,
+   "accepted_blocks": 0,
+   "retired_blocks": 0,
+   "aborted_blocks": 0,
+   "key_loads": 3,
+   "stall_edges": 0
+  },
+  "data_round1x1": {
+   "accepted": 2,
+   "retired": 1,
+   "aborted": 1,
+   "accepted_blocks": 2,
+   "retired_blocks": 1,
+   "aborted_blocks": 1,
+   "key_loads": 2,
+   "stall_edges": 0
+  },
+  "data_midx1": {
+   "accepted": 2,
+   "retired": 1,
+   "aborted": 1,
+   "accepted_blocks": 2,
+   "retired_blocks": 1,
+   "aborted_blocks": 1,
+   "key_loads": 2,
+   "stall_edges": 0
+  },
+  "data_final_roundx1": {
+   "accepted": 2,
+   "retired": 1,
+   "aborted": 1,
+   "accepted_blocks": 2,
+   "retired_blocks": 1,
+   "aborted_blocks": 1,
+   "key_loads": 2,
+   "stall_edges": 0
+  },
+  "first_valid_readyx1": {
+   "accepted": 3,
+   "retired": 3,
+   "aborted": 0,
+   "accepted_blocks": 3,
+   "retired_blocks": 3,
+   "aborted_blocks": 0,
+   "key_loads": 2,
+   "stall_edges": 79
+  },
+  "output_stallx1": {
+   "accepted": 2,
+   "retired": 1,
+   "aborted": 1,
+   "accepted_blocks": 2,
+   "retired_blocks": 1,
+   "aborted_blocks": 1,
+   "key_loads": 2,
+   "stall_edges": 82
+  },
+  "idlex3": {
+   "accepted": 1,
+   "retired": 1,
+   "aborted": 0,
+   "accepted_blocks": 1,
+   "retired_blocks": 1,
+   "aborted_blocks": 0,
+   "key_loads": 2,
+   "stall_edges": 0
+  },
+  "expand_earlyx3": {
+   "accepted": 0,
+   "retired": 0,
+   "aborted": 0,
+   "accepted_blocks": 0,
+   "retired_blocks": 0,
+   "aborted_blocks": 0,
+   "key_loads": 2,
+   "stall_edges": 0
+  },
+  "expand_last_commitx3": {
+   "accepted": 0,
+   "retired": 0,
+   "aborted": 0,
+   "accepted_blocks": 0,
+   "retired_blocks": 0,
+   "aborted_blocks": 0,
+   "key_loads": 3,
+   "stall_edges": 0
+  },
+  "data_round1x3": {
+   "accepted": 2,
+   "retired": 1,
+   "aborted": 1,
+   "accepted_blocks": 2,
+   "retired_blocks": 1,
+   "aborted_blocks": 1,
+   "key_loads": 2,
+   "stall_edges": 0
+  },
+  "data_midx3": {
+   "accepted": 2,
+   "retired": 1,
+   "aborted": 1,
+   "accepted_blocks": 2,
+   "retired_blocks": 1,
+   "aborted_blocks": 1,
+   "key_loads": 2,
+   "stall_edges": 0
+  },
+  "data_final_roundx3": {
+   "accepted": 2,
+   "retired": 1,
+   "aborted": 1,
+   "accepted_blocks": 2,
+   "retired_blocks": 1,
+   "aborted_blocks": 1,
+   "key_loads": 2,
+   "stall_edges": 0
+  },
+  "first_valid_readyx3": {
+   "accepted": 3,
+   "retired": 3,
+   "aborted": 0,
+   "accepted_blocks": 3,
+   "retired_blocks": 3,
+   "aborted_blocks": 0,
+   "key_loads": 2,
+   "stall_edges": 79
+  },
+  "output_stallx3": {
+   "accepted": 2,
+   "retired": 1,
+   "aborted": 1,
+   "accepted_blocks": 2,
+   "retired_blocks": 1,
+   "aborted_blocks": 1,
+   "key_loads": 2,
+   "stall_edges": 82
+  }
+ }
+}

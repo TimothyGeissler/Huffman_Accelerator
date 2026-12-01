@@ -1,0 +1,163 @@
+{
+ "action": "mutation",
+ "srcid": "e399274dc50b61149b9faf3370e2d9831e3d7ffdd768a1c9392d4e486edd9252",
+ "start_iso": "2026-12-01T09:34:13Z",
+ "cases": [
+  {
+   "key": "mutation|icarus|aes_top_corrupt|std|mut",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_corrupt_std.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_corrupt_std.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "fault must be detected",
+   "clean": false,
+   "scenario": "std"
+  },
+  {
+   "key": "mutation|icarus|aes_top_corrupt|held_reset|mut",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_corrupt_held_reset.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_corrupt_held_reset.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "fault must be detected",
+   "clean": false,
+   "scenario": "held_reset"
+  },
+  {
+   "key": "mutation|icarus|aes_top_swap|std|mut",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_swap_std.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_swap_std.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "fault must be detected",
+   "clean": false,
+   "scenario": "std"
+  },
+  {
+   "key": "mutation|icarus|aes_top_dup|std|mut",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_dup_std.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_dup_std.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "fault must be detected",
+   "clean": false,
+   "scenario": "std"
+  },
+  {
+   "key": "mutation|icarus|aes_top|std|clean",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_std_clean.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_std_clean.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "clean control (unmutated top)",
+   "clean": true,
+   "scenario": "std"
+  },
+  {
+   "key": "mutation|icarus|aes_top|held_reset|clean",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_held_reset_clean.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_icarus_L2_aes_top_held_reset_clean.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "clean control (unmutated top)",
+   "clean": true,
+   "scenario": "held_reset"
+  },
+  {
+   "key": "mutation|verilator|aes_top_corrupt|std|mut",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_corrupt_std.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_corrupt_std.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "fault must be detected",
+   "clean": false,
+   "scenario": "std"
+  },
+  {
+   "key": "mutation|verilator|aes_top_corrupt|held_reset|mut",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_corrupt_held_reset.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_corrupt_held_reset.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "fault must be detected",
+   "clean": false,
+   "scenario": "held_reset"
+  },
+  {
+   "key": "mutation|verilator|aes_top_swap|std|mut",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_swap_std.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_swap_std.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "fault must be detected",
+   "clean": false,
+   "scenario": "std"
+  },
+  {
+   "key": "mutation|verilator|aes_top_dup|std|mut",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_dup_std.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_dup_std.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "fault must be detected",
+   "clean": false,
+   "scenario": "std"
+  },
+  {
+   "key": "mutation|verilator|aes_top|std|clean",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_std_clean.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_std_clean.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "clean control (unmutated top)",
+   "clean": true,
+   "scenario": "std"
+  },
+  {
+   "key": "mutation|verilator|aes_top|held_reset|clean",
+   "tests": {
+    "mutation_detected": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_held_reset_clean.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T093413Z_e399274dc5/results/mutation_verilator_L2_aes_top_held_reset_clean.json",
+   "unit_only": false,
+   "workload": "mutation",
+   "notes": "clean control (unmutated top)",
+   "clean": true,
+   "scenario": "held_reset"
+  }
+ ]
+}

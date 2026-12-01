@@ -1,0 +1,21 @@
+{
+ "top": "aes_top_dup",
+ "scenario": "std",
+ "clean": false,
+ "lanes": 2,
+ "errors": 10,
+ "first_error": "edge 229: visible lane 0 mismatch got=c32d9c183e5b132e3e43fd740aa1290f want=f7a12fbd205557f9077a2bb33a0fca6c",
+ "first_error_edge": 229,
+ "retired": 4,
+ "aborted": 0,
+ "stats": {
+  "accepted": 4,
+  "retired": 4,
+  "aborted": 0,
+  "accepted_blocks": 8,
+  "retired_blocks": 8,
+  "aborted_blocks": 0,
+  "key_loads": 1,
+  "stall_edges": 0
+ }
+}

@@ -1,0 +1,487 @@
+{
+ "action": "benchmarks",
+ "srcid": "a5b0ce7c5844348b70e62ea7f42c1d6b5ad9bf404c06ad03e85d1318f2cc03b4",
+ "start_iso": "2026-12-01T12:20:48Z",
+ "cases": [
+  {
+   "key": "bench|icarus|L1|B1|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B1_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B1_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|icarus|L1|B2|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B2_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B2_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B2"
+  },
+  {
+   "key": "bench|icarus|L1|B3|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B3_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B3_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B3"
+  },
+  {
+   "key": "bench|icarus|L1|B4|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B4_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B4_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B4"
+  },
+  {
+   "key": "bench|icarus|L1|B1|p2.5",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B1_p2.5.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B1_p2.5.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "second clock period",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|icarus|L1|B2|p2.5",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B2_p2.5.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L1_B2_p2.5.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "second clock period",
+   "workload_name": "B2"
+  },
+  {
+   "key": "bench|icarus|L8|B1|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L8_B1_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L8_B1_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|icarus|L8|B2|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L8_B2_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L8_B2_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B2"
+  },
+  {
+   "key": "bench|icarus|L8|B3|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L8_B3_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L8_B3_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B3"
+  },
+  {
+   "key": "bench|icarus|L8|B4|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L8_B4_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L8_B4_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B4"
+  },
+  {
+   "key": "bench|icarus|L16|B1|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L16_B1_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L16_B1_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|icarus|L16|B2|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L16_B2_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L16_B2_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B2"
+  },
+  {
+   "key": "bench|icarus|L16|B3|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L16_B3_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L16_B3_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B3"
+  },
+  {
+   "key": "bench|icarus|L16|B4|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L16_B4_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L16_B4_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B4"
+  },
+  {
+   "key": "bench|icarus|L32|B1|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B1_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B1_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|icarus|L32|B2|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B2_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B2_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B2"
+  },
+  {
+   "key": "bench|icarus|L32|B3|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B3_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B3_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B3"
+  },
+  {
+   "key": "bench|icarus|L32|B4|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B4_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B4_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B4"
+  },
+  {
+   "key": "bench|icarus|L32|B1|p2.5",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B1_p2.5.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B1_p2.5.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "second clock period",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|icarus|L32|B2|p2.5",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B2_p2.5.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_icarus_L32_B2_p2.5.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "second clock period",
+   "workload_name": "B2"
+  },
+  {
+   "key": "bench|verilator|L1|B1|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B1_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B1_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|verilator|L1|B2|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B2_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B2_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B2"
+  },
+  {
+   "key": "bench|verilator|L1|B3|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B3_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B3_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B3"
+  },
+  {
+   "key": "bench|verilator|L1|B4|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B4_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B4_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B4"
+  },
+  {
+   "key": "bench|verilator|L1|B1|p2.5",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B1_p2.5.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B1_p2.5.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "second clock period",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|verilator|L1|B2|p2.5",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B2_p2.5.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L1_B2_p2.5.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "second clock period",
+   "workload_name": "B2"
+  },
+  {
+   "key": "bench|verilator|L8|B1|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L8_B1_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L8_B1_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|verilator|L8|B2|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L8_B2_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L8_B2_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B2"
+  },
+  {
+   "key": "bench|verilator|L8|B3|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L8_B3_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L8_B3_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B3"
+  },
+  {
+   "key": "bench|verilator|L8|B4|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L8_B4_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L8_B4_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B4"
+  },
+  {
+   "key": "bench|verilator|L16|B1|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L16_B1_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L16_B1_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|verilator|L16|B2|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L16_B2_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L16_B2_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B2"
+  },
+  {
+   "key": "bench|verilator|L16|B3|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L16_B3_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L16_B3_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B3"
+  },
+  {
+   "key": "bench|verilator|L16|B4|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L16_B4_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L16_B4_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B4"
+  },
+  {
+   "key": "bench|verilator|L32|B1|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B1_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B1_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|verilator|L32|B2|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B2_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B2_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B2"
+  },
+  {
+   "key": "bench|verilator|L32|B3|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B3_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B3_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B3"
+  },
+  {
+   "key": "bench|verilator|L32|B4|p10.0",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B4_p10.0.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B4_p10.0.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "",
+   "workload_name": "B4"
+  },
+  {
+   "key": "bench|verilator|L32|B1|p2.5",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B1_p2.5.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B1_p2.5.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "second clock period",
+   "workload_name": "B1"
+  },
+  {
+   "key": "bench|verilator|L32|B2|p2.5",
+   "tests": {
+    "bench_suite": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B2_p2.5.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T122048Z_a5b0ce7c58_benchmarks/results/bench_verilator_L32_B2_p2.5.json",
+   "unit_only": false,
+   "workload": "bench",
+   "notes": "second clock period",
+   "workload_name": "B2"
+  }
+ ]
+}

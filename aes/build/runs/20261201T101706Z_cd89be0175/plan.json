@@ -1,0 +1,111 @@
+{
+ "action": "random",
+ "srcid": "cd89be017588b7762c6e95ab24e57236f302afa7731bf27a414cf14593df43bb",
+ "start_iso": "2026-12-01T10:17:06Z",
+ "cases": [
+  {
+   "key": "random|icarus|L2|s1",
+   "tests": {
+    "random_traffic": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_icarus_L2_s1.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_icarus_L2_s1.json",
+   "unit_only": false,
+   "workload": "random",
+   "notes": "seed 1",
+   "seed": 1,
+   "lanes": 2
+  },
+  {
+   "key": "random|icarus|L2|s2",
+   "tests": {
+    "random_traffic": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_icarus_L2_s2.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_icarus_L2_s2.json",
+   "unit_only": false,
+   "workload": "random",
+   "notes": "seed 2",
+   "seed": 2,
+   "lanes": 2
+  },
+  {
+   "key": "random|icarus|L2|s3",
+   "tests": {
+    "random_traffic": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_icarus_L2_s3.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_icarus_L2_s3.json",
+   "unit_only": false,
+   "workload": "random",
+   "notes": "seed 3",
+   "seed": 3,
+   "lanes": 2
+  },
+  {
+   "key": "random|icarus|L2|s4",
+   "tests": {
+    "random_traffic": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_icarus_L2_s4.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_icarus_L2_s4.json",
+   "unit_only": false,
+   "workload": "random",
+   "notes": "seed 4",
+   "seed": 4,
+   "lanes": 2
+  },
+  {
+   "key": "random|verilator|L2|s1",
+   "tests": {
+    "random_traffic": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_verilator_L2_s1.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_verilator_L2_s1.json",
+   "unit_only": false,
+   "workload": "random",
+   "notes": "seed 1",
+   "seed": 1,
+   "lanes": 2
+  },
+  {
+   "key": "random|verilator|L2|s2",
+   "tests": {
+    "random_traffic": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_verilator_L2_s2.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_verilator_L2_s2.json",
+   "unit_only": false,
+   "workload": "random",
+   "notes": "seed 2",
+   "seed": 2,
+   "lanes": 2
+  },
+  {
+   "key": "random|verilator|L2|s3",
+   "tests": {
+    "random_traffic": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_verilator_L2_s3.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_verilator_L2_s3.json",
+   "unit_only": false,
+   "workload": "random",
+   "notes": "seed 3",
+   "seed": 3,
+   "lanes": 2
+  },
+  {
+   "key": "random|verilator|L2|s4",
+   "tests": {
+    "random_traffic": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_verilator_L2_s4.xml",
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T101706Z_cd89be0175/results/random_verilator_L2_s4.json",
+   "unit_only": false,
+   "workload": "random",
+   "notes": "seed 4",
+   "seed": 4,
+   "lanes": 2
+  }
+ ]
+}

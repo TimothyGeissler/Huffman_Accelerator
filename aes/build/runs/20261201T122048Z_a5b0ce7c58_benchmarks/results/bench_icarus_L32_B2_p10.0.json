@@ -1,0 +1,35 @@
+[
+ {
+  "bench": "B2",
+  "lanes": 32,
+  "period_ns": 10.0,
+  "ok": true,
+  "batches": 256,
+  "retired": 256,
+  "aborted": 0,
+  "retired_blocks": 8192,
+  "inclusive_cycles": 44032,
+  "blocks_per_cycle": 0.18604651162790697,
+  "bytes_per_cycle": 2.9767441860465116,
+  "utilization": 1.0,
+  "key_loads": 1,
+  "stall_edges": 0,
+  "n_batches": 256,
+  "first_A": 57,
+  "last_O": 44088,
+  "a_to_a_intervals": [
+   172
+  ],
+  "va": {
+   "min": 171,
+   "median": 171.0,
+   "max": 171
+  },
+  "oa": {
+   "min": 171,
+   "median": 171.0,
+   "max": 171
+  },
+  "ct_digest": "4beefc462750c23ba3c922ad84b50675ead5e69833d3e8fcc9632eb9b37857e6"
+ }
+]

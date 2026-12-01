@@ -1,0 +1,37 @@
+{
+ "name": "d7_timing_trace",
+ "lanes": 1,
+ "kind": "rtl",
+ "stats": {
+  "accepted": 3,
+  "retired": 3,
+  "aborted": 0,
+  "accepted_blocks": 3,
+  "retired_blocks": 3,
+  "aborted_blocks": 0,
+  "key_loads": 2,
+  "stall_edges": 0
+ },
+ "errors": [],
+ "edges": 623,
+ "srcid": "ff95bee9f232a8863a7566b44a1aedd5eb48e0793fc2f8685477ec9808bf5693",
+ "trace": {
+  "K": 6,
+  "A1": 57,
+  "V1": 228,
+  "O1": 228,
+  "A2": 229,
+  "V2": 400,
+  "O2": 400,
+  "K2": 401,
+  "A3": 452,
+  "O3": 623,
+  "dAK": 51,
+  "dA": 172,
+  "dV1A": 171,
+  "dV2A": 171,
+  "dK2O": 1,
+  "dA3K": 51,
+  "dO3A": 171
+ }
+}

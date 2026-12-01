@@ -1,0 +1,27 @@
+== OBS0/OBS1: original enc_aes (single-block core) ==
+warning: Found both default and explicit timescale based delays. Use
+       : -Wtimescale to find the design element(s) with no explicit
+       : timescale.
+instream=01071f7f01071f7f00030f3f00030f3f
+PHASE0_REPRO phase1 result = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+PHASE0_REPRO OBS0 CONFIRMED: ciphertext contains unknowns
+PHASE0_REPRO phase2 result = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+PHASE0_REPRO OBS1 CONFIRMED: first result held; second transaction never started
+== OBS0b: original enc_aes after generic Yosys synthesis ==
+PHASE0_REPRO phase1 result = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+PHASE0_REPRO OBS0 CONFIRMED: ciphertext contains unknowns
+PHASE0_REPRO phase2 result = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+PHASE0_REPRO OBS1 CONFIRMED: first result held; second transaction never started
+== OBS2: constant-lane frontend stub weakness ==
+TEST PASSED
+test_enc.v:1: error: 'test_enc' has already been declared in this scope.
+./test_enc.v:1:      : It was declared here as a module.
+test_enc.v:4: error: Module test_enc was already declared here: ./test_enc.v:1
+
+== SUMMARY ==
+OBS0  original core prints unknown ciphertext (delay-based loops unreliable
+      under multi-driver scheduling and fully lost in synthesis) - FAILING.
+OBS1  second plaintext+key never starts; first result held forever - FAILING.
+OBS2  frontend_tb PASSES with the real build AND with a lane-swapped variant
+      because all 32 stubs return constant ones: distinct lane payloads and
+      an independent scoreboard are mandatory in the release suite.

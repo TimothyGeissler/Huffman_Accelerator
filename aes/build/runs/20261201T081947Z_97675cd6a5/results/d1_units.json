@@ -1,0 +1,8 @@
+{
+ "unit_only": true,
+ "srcid": "97675cd6a548b026ca36c4dde74ad19c4430007cb7279fb8dd042cbf404f277d",
+ "d1": true,
+ "d2k": true,
+ "d1_out": "D1 checked: sbox=256 rcon=10 shiftrows=1 mixcol=35 errors=0\nD1 PASS\n/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/unit/tb_d1.v:74: $finish called at 302000 (1ps)",
+ "d2k_out": "D2-KEY checked 11 round keys x 3 scenarios errors=0\nD2K PASS\n/home/timdg/Documents/Projects/Huffman_Accelerator/aes/tb/unit/tb_d2key.v:114: $finish called at 1820000 (1ps)"
+}

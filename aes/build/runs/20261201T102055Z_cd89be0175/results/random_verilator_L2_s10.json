@@ -1,0 +1,43 @@
+{
+ "seed": 10,
+ "lanes": 2,
+ "bins": {
+  "gap_short": 45,
+  "mask_full": 29,
+  "popcount_full": 29,
+  "lane_active_first": 48,
+  "lane_active_last": 44,
+  "gap_long": 18,
+  "mask_onehot": 34,
+  "popcount1": 34,
+  "mask_sparse": 34,
+  "lane_inactive": 34,
+  "mask_random": 7,
+  "stall_1_3": 12,
+  "stall_by_sparse": 30,
+  "rep_same_key": 1,
+  "stall_4_15": 19,
+  "key_changed": 22,
+  "rep_diff_key": 1,
+  "key_same": 9,
+  "key_data_collision": 6,
+  "rekey_waits_output": 8,
+  "reset_expand": 1,
+  "reset_recovery": 4,
+  "reset_data_midround": 1,
+  "reset_data_lastround": 1,
+  "reset_holding": 1,
+  "stall_16_32": 18
+ },
+ "srcid": "cd89be017588b7762c6e95ab24e57236f302afa7731bf27a414cf14593df43bb",
+ "stats": {
+  "accepted": 67,
+  "retired": 64,
+  "aborted": 3,
+  "accepted_blocks": 100,
+  "retired_blocks": 94,
+  "aborted_blocks": 6,
+  "key_loads": 37,
+  "stall_edges": 575
+ }
+}

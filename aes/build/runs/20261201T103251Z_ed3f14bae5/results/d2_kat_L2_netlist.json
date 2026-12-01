@@ -1,0 +1,18 @@
+{
+ "name": "d2_kat",
+ "lanes": 2,
+ "kind": "netlist",
+ "stats": {
+  "accepted": 0,
+  "retired": 0,
+  "aborted": 0,
+  "accepted_blocks": 0,
+  "retired_blocks": 0,
+  "aborted_blocks": 0,
+  "key_loads": 0,
+  "stall_edges": 0
+ },
+ "errors": [],
+ "edges": 5,
+ "srcid": "ed3f14bae54bf1c1bd1d6539cd1321eff62732379c30df7cc4f1b4e7bb474baf"
+}

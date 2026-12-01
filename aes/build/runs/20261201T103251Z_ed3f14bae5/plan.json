@@ -1,0 +1,103 @@
+{
+ "action": "netlist",
+ "srcid": "ed3f14bae54bf1c1bd1d6539cd1321eff62732379c30df7cc4f1b4e7bb474baf",
+ "start_iso": "2026-12-01T10:32:51Z",
+ "cases": [
+  {
+   "key": "netlist|icarus|L1",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d6_lanes": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T103251Z_ed3f14bae5/results/netlist_icarus_L1.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "generic netlist: external FIPS, stalled rekey, reset recovery, lane ordering"
+  },
+  {
+   "key": "netlist|icarus|L2",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d6_lanes": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T103251Z_ed3f14bae5/results/netlist_icarus_L2.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "generic netlist: external FIPS, stalled rekey, reset recovery, lane ordering"
+  },
+  {
+   "key": "netlist|verilator|L1",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d6_lanes": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T103251Z_ed3f14bae5/results/netlist_verilator_L1.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "generic netlist: external FIPS, stalled rekey, reset recovery, lane ordering"
+  },
+  {
+   "key": "netlist|verilator|L2",
+   "tests": {
+    "d2_kat": "PASS",
+    "d3_b2b_rekey": "PASS",
+    "d4_reset": "PASS",
+    "d5_flow": "PASS",
+    "d6_lanes": "PASS"
+   },
+   "xml": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T103251Z_ed3f14bae5/results/netlist_verilator_L2.xml",
+   "js": null,
+   "unit_only": false,
+   "workload": null,
+   "notes": "generic netlist: external FIPS, stalled rekey, reset recovery, lane ordering"
+  },
+  {
+   "key": "trace_compare|icarus|L1",
+   "tests": {},
+   "xml": null,
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T103251Z_ed3f14bae5/results/trace_compare_icarus_L1.json",
+   "unit_only": false,
+   "workload": "wl_trace_compare",
+   "notes": "RTL vs netlist public-port transfer edges and payloads, identical stimulus"
+  },
+  {
+   "key": "trace_compare|icarus|L2",
+   "tests": {},
+   "xml": null,
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T103251Z_ed3f14bae5/results/trace_compare_icarus_L2.json",
+   "unit_only": false,
+   "workload": "wl_trace_compare",
+   "notes": "RTL vs netlist public-port transfer edges and payloads, identical stimulus"
+  },
+  {
+   "key": "trace_compare|verilator|L1",
+   "tests": {},
+   "xml": null,
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T103251Z_ed3f14bae5/results/trace_compare_verilator_L1.json",
+   "unit_only": false,
+   "workload": "wl_trace_compare",
+   "notes": "RTL vs netlist public-port transfer edges and payloads, identical stimulus"
+  },
+  {
+   "key": "trace_compare|verilator|L2",
+   "tests": {},
+   "xml": null,
+   "js": "/home/timdg/Documents/Projects/Huffman_Accelerator/aes/build/runs/20261201T103251Z_ed3f14bae5/results/trace_compare_verilator_L2.json",
+   "unit_only": false,
+   "workload": "wl_trace_compare",
+   "notes": "RTL vs netlist public-port transfer edges and payloads, identical stimulus"
+  }
+ ]
+}

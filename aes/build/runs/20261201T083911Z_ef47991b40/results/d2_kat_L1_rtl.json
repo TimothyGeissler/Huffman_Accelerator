@@ -1,0 +1,18 @@
+{
+ "name": "d2_kat",
+ "lanes": 1,
+ "kind": "rtl",
+ "stats": {
+  "accepted": 0,
+  "retired": 0,
+  "aborted": 0,
+  "accepted_blocks": 0,
+  "retired_blocks": 0,
+  "aborted_blocks": 0,
+  "key_loads": 0,
+  "stall_edges": 0
+ },
+ "errors": [],
+ "edges": 5,
+ "srcid": "ef47991b40a39ba15ffa04b46fa85156381b8f456d407319b705c28820bafe9d"
+}

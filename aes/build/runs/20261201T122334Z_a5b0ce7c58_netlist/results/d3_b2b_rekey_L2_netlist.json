@@ -1,0 +1,18 @@
+{
+ "name": "d3_b2b_rekey",
+ "lanes": 2,
+ "kind": "netlist",
+ "stats": {
+  "accepted": 4,
+  "retired": 4,
+  "aborted": 0,
+  "accepted_blocks": 4,
+  "retired_blocks": 4,
+  "aborted_blocks": 0,
+  "key_loads": 3,
+  "stall_edges": 79
+ },
+ "errors": [],
+ "edges": 1138,
+ "srcid": "a5b0ce7c5844348b70e62ea7f42c1d6b5ad9bf404c06ad03e85d1318f2cc03b4"
+}
